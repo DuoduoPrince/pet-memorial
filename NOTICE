@@ -1,0 +1,24 @@
+Third-party components and licenses
+====================================
+
+This project uses the following open-source packages via npm:
+
+- React / React DOM — MIT
+- React Router — MIT
+- Vite / @vitejs/plugin-react — MIT
+- Tailwind CSS / PostCSS / Autoprefixer — MIT
+- Lucide React — ISC
+- @cloudbase/js-sdk — Apache-2.0
+
+Fonts are self-hosted from @fontsource packages and bundled in src/assets/fonts:
+
+- Fraunces — SIL Open Font License 1.1
+- Noto Sans SC — SIL Open Font License 1.1
+- Noto Serif SC — SIL Open Font License 1.1
+
+Only latin and Chinese simplified subsets (woff2) are kept. The full license
+text for each font is included in the corresponding node_modules/@fontsource/*
+package (LICENSE file) and is available from the google/fonts repository.
+
+Photos and archive text are uploaded by end users at runtime and are not
+included in this repository.
